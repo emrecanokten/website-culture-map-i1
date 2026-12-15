@@ -1,0 +1,36 @@
+[
+  {
+    "id": "comm_eval",
+    "title": "Communicating × Evaluating",
+    "sourceImage": "quad1-comm_eval.png",
+    "x": {
+      "scoreId": "evaluating",
+      "inverted": false,
+      "lowLabel": "Direct negative feedback",
+      "highLabel": "Indirect negative feedback"
+    },
+    "y": {
+      "scoreId": "communicating",
+      "inverted": true,
+      "lowLabel": "High-context / implicit",
+      "highLabel": "Low-context / explicit"
+    }
+  },
+  {
+    "id": "expr_conf",
+    "title": "Expressiveness × Disagreeing",
+    "sourceImage": "quad2-expr_conf.png",
+    "x": {
+      "scoreId": "disagreeing",
+      "inverted": false,
+      "lowLabel": "Confrontational",
+      "highLabel": "Avoids confrontation"
+    },
+    "y": {
+      "scoreId": "emotionalExpressiveness",
+      "inverted": false,
+      "lowLabel": "Emotionally unexpressive",
+      "highLabel": "Emotionally expressive"
+    }
+  }
+]

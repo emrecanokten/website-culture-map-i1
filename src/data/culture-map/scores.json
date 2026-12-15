@@ -1,0 +1,273 @@
+{
+  "US": {
+    "communicating": 6,
+    "evaluating": 52,
+    "persuading": 96,
+    "leading": 38,
+    "deciding": 54,
+    "trusting": 6,
+    "disagreeing": 44,
+    "scheduling": 24,
+    "emotionalExpressiveness": 56
+  },
+  "UK": {
+    "communicating": 32,
+    "evaluating": 55,
+    "persuading": 76,
+    "leading": 40,
+    "deciding": 44,
+    "trusting": 28,
+    "disagreeing": 52,
+    "scheduling": 28,
+    "emotionalExpressiveness": 46
+  },
+  "CA": {
+    "communicating": 11,
+    "evaluating": 58,
+    "persuading": 92,
+    "leading": 28
+  },
+  "AU": {
+    "communicating": 9,
+    "evaluating": 46,
+    "persuading": 88,
+    "leading": 20,
+    "trusting": 22,
+    "disagreeing": 34
+  },
+  "NL": {
+    "communicating": 20,
+    "evaluating": 10,
+    "persuading": 74,
+    "leading": 8,
+    "deciding": 24,
+    "trusting": 10,
+    "disagreeing": 10,
+    "scheduling": 20,
+    "emotionalExpressiveness": 40
+  },
+  "DE": {
+    "communicating": 23,
+    "evaluating": 22,
+    "persuading": 38,
+    "leading": 48,
+    "deciding": 34,
+    "trusting": 24,
+    "disagreeing": 22,
+    "scheduling": 6,
+    "emotionalExpressiveness": 30
+  },
+  "FI": {
+    "communicating": 26,
+    "leading": 30,
+    "trusting": 26
+  },
+  "DK": {
+    "communicating": 28,
+    "evaluating": 26,
+    "persuading": 66,
+    "leading": 6,
+    "trusting": 8,
+    "disagreeing": 26,
+    "scheduling": 26,
+    "emotionalExpressiveness": 36
+  },
+  "SE": {
+    "persuading": 64,
+    "leading": 10,
+    "deciding": 16,
+    "disagreeing": 62,
+    "scheduling": 16,
+    "emotionalExpressiveness": 28
+  },
+  "NO": {
+    "evaluating": 36
+  },
+  "CH": {
+    "scheduling": 8
+  },
+  "AT": {
+    "trusting": 32
+  },
+  "PL": {
+    "communicating": 42,
+    "leading": 66,
+    "trusting": 30,
+    "scheduling": 38
+  },
+  "CZ": {
+    "scheduling": 40
+  },
+  "FR": {
+    "communicating": 67,
+    "evaluating": 18,
+    "persuading": 12,
+    "leading": 58,
+    "deciding": 64,
+    "trusting": 48,
+    "disagreeing": 8,
+    "scheduling": 50,
+    "emotionalExpressiveness": 90
+  },
+  "IT": {
+    "communicating": 60,
+    "evaluating": 34,
+    "persuading": 8,
+    "leading": 60,
+    "deciding": 70,
+    "trusting": 56,
+    "disagreeing": 32,
+    "scheduling": 62,
+    "emotionalExpressiveness": 76
+  },
+  "ES": {
+    "communicating": 54,
+    "evaluating": 38,
+    "persuading": 26,
+    "leading": 62,
+    "trusting": 52,
+    "disagreeing": 30,
+    "scheduling": 60,
+    "emotionalExpressiveness": 84
+  },
+  "RU": {
+    "communicating": 70,
+    "evaluating": 6,
+    "persuading": 22,
+    "leading": 68,
+    "deciding": 78,
+    "trusting": 70,
+    "disagreeing": 24,
+    "scheduling": 64
+  },
+  "IL": {
+    "communicating": 72,
+    "evaluating": 8,
+    "leading": 18,
+    "disagreeing": 6,
+    "emotionalExpressiveness": 92
+  },
+  "GR": {
+    "disagreeing": 7,
+    "emotionalExpressiveness": 95
+  },
+  "TR": {
+    "trusting": 74,
+    "scheduling": 80
+  },
+  "BR": {
+    "communicating": 57,
+    "evaluating": 66,
+    "persuading": 50,
+    "leading": 50,
+    "deciding": 58,
+    "trusting": 82,
+    "disagreeing": 64,
+    "scheduling": 78,
+    "emotionalExpressiveness": 72
+  },
+  "AR": {
+    "communicating": 52,
+    "evaluating": 70,
+    "persuading": 52
+  },
+  "MX": {
+    "communicating": 62,
+    "evaluating": 68,
+    "persuading": 54,
+    "leading": 64,
+    "trusting": 76,
+    "disagreeing": 72,
+    "scheduling": 66,
+    "emotionalExpressiveness": 70
+  },
+  "PE": {
+    "communicating": 64,
+    "leading": 70,
+    "disagreeing": 86,
+    "emotionalExpressiveness": 64
+  },
+  "IN": {
+    "communicating": 78,
+    "evaluating": 76,
+    "leading": 82,
+    "deciding": 82,
+    "trusting": 88,
+    "disagreeing": 70,
+    "scheduling": 86,
+    "emotionalExpressiveness": 80
+  },
+  "CN": {
+    "communicating": 88,
+    "evaluating": 84,
+    "leading": 84,
+    "deciding": 88,
+    "trusting": 86,
+    "disagreeing": 84,
+    "scheduling": 84,
+    "emotionalExpressiveness": 18
+  },
+  "JP": {
+    "communicating": 97,
+    "evaluating": 80,
+    "leading": 92,
+    "deciding": 6,
+    "trusting": 68,
+    "disagreeing": 94,
+    "scheduling": 12,
+    "emotionalExpressiveness": 8
+  },
+  "KR": {
+    "communicating": 91,
+    "evaluating": 86,
+    "leading": 94,
+    "disagreeing": 90,
+    "emotionalExpressiveness": 16
+  },
+  "SG": {
+    "communicating": 76,
+    "disagreeing": 66
+  },
+  "ID": {
+    "communicating": 94,
+    "evaluating": 97,
+    "disagreeing": 90
+  },
+  "TH": {
+    "communicating": 92,
+    "evaluating": 88,
+    "trusting": 78,
+    "disagreeing": 97
+  },
+  "PH": {
+    "disagreeing": 90,
+    "emotionalExpressiveness": 55
+  },
+  "SA": {
+    "communicating": 81,
+    "evaluating": 78,
+    "leading": 80,
+    "trusting": 96,
+    "disagreeing": 74,
+    "scheduling": 90,
+    "emotionalExpressiveness": 78
+  },
+  "IR": {
+    "communicating": 83
+  },
+  "KE": {
+    "communicating": 85,
+    "evaluating": 92,
+    "scheduling": 97
+  },
+  "NG": {
+    "leading": 97,
+    "deciding": 96,
+    "trusting": 92,
+    "scheduling": 94
+  },
+  "GH": {
+    "evaluating": 94,
+    "disagreeing": 88
+  }
+}

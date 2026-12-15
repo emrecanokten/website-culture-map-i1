@@ -1,0 +1,82 @@
+[
+  {
+    "id": "communicating",
+    "label": "Communicating",
+    "leftPole": "Low-context",
+    "rightPole": "High-context",
+    "leftDefinition": "Good communication is precise, simple, and clear. Messages are expressed and understood at face value. Repetition is appreciated if it helps clarify the communication.",
+    "rightDefinition": "Good communication is sophisticated, nuanced, and layered. Messages are both spoken and read between the lines. Messages are often implied but not plainly expressed.",
+    "color": "#0F766E",
+    "sourceImage": "scale1-communication.png"
+  },
+  {
+    "id": "evaluating",
+    "label": "Evaluating",
+    "leftPole": "Direct negative feedback",
+    "rightPole": "Indirect negative feedback",
+    "leftDefinition": "Feedback is provided frankly, bluntly, and honestly. Negative messages stand alone and are not softened by positive ones. Absolute descriptors are common, and criticism may be delivered to an individual in front of a group.",
+    "rightDefinition": "Feedback is provided softly, subtly, and diplomatically. Positive messages are used to wrap the negative ones. Qualifying descriptors are common, and criticism is given in private.",
+    "color": "#B45309",
+    "sourceImage": "scale2-evaluating.png"
+  },
+  {
+    "id": "persuading",
+    "label": "Persuading",
+    "leftPole": "Principles-first",
+    "rightPole": "Applications-first",
+    "leftDefinition": "Individuals are trained to first develop the theory or complex concept before presenting a fact, statement, or opinion. The preference is to begin a message or report by building up a theoretical argument before moving on to a conclusion. The conceptual principles underlying each situation are valued.",
+    "rightDefinition": "Individuals are trained to begin with a fact, statement, or opinion and later add concepts to back up or explain the conclusion as necessary. The preference is to begin a message or report with an executive summary or bullet points. Discussions are approached in a practical, concrete manner.",
+    "color": "#6D28D9",
+    "sourceImage": "scale3-persuasion.png"
+  },
+  {
+    "id": "leading",
+    "label": "Leading",
+    "leftPole": "Egalitarian",
+    "rightPole": "Hierarchical",
+    "leftDefinition": "The ideal distance between a boss and a subordinate is low. The best boss is a facilitator among equals. Organizational structures are flat. Communication often skips hierarchical lines.",
+    "rightDefinition": "The ideal distance between a boss and a subordinate is high. The best boss is a strong director who leads from the front. Status is important. Organizational structures are multilayered and fixed. Communication follows set hierarchical lines.",
+    "color": "#3730A3",
+    "sourceImage": "scale4-leading.png"
+  },
+  {
+    "id": "deciding",
+    "label": "Deciding",
+    "leftPole": "Consensual",
+    "rightPole": "Top-down",
+    "leftDefinition": "Decisions are made in groups through unanimous agreement.",
+    "rightDefinition": "Decisions are made by individuals, usually the boss.",
+    "color": "#047857",
+    "sourceImage": "scale5-deciding.png"
+  },
+  {
+    "id": "trusting",
+    "label": "Trusting",
+    "leftPole": "Task-based",
+    "rightPole": "Relationship-based",
+    "leftDefinition": "Trust is built through business-related activities. Work relationships are built and dropped easily, based on the practicality of the situation. You do good work consistently, you are reliable, I enjoy working with you, I trust you.",
+    "rightDefinition": "Trust is built through sharing meals, evening drinks, and visits at the coffee machine. Work relationships build up slowly over the long term. I have seen who you are at a deep level, I have shared personal time with you, I know others well who trust you, I trust you.",
+    "color": "#BE123C",
+    "sourceImage": "scale6-trust.png"
+  },
+  {
+    "id": "disagreeing",
+    "label": "Disagreeing",
+    "leftPole": "Confrontational",
+    "rightPole": "Avoids confrontation",
+    "leftDefinition": "Disagreement and debate are positive for the team or organization. Open confrontation is appropriate and will not negatively impact the relationship.",
+    "rightDefinition": "Disagreement and debate are negative for the team or organization. Open confrontation is inappropriate and will break group harmony or negatively impact the relationship.",
+    "color": "#B91C1C",
+    "sourceImage": "scale7-disagreeing.png"
+  },
+  {
+    "id": "scheduling",
+    "label": "Scheduling",
+    "leftPole": "Linear-time",
+    "rightPole": "Flexible-time",
+    "leftDefinition": "Project steps are approached sequentially, completing one task before beginning the next. One thing at a time, with few interruptions. The focus is on the deadline and sticking to the schedule. Promptness and organisation are valued over flexibility.",
+    "rightDefinition": "Project steps are approached in a fluid manner, changing tasks as opportunities arise. Many things are dealt with at once and interruptions are accepted. The focus is on adaptability. Flexibility is valued over organisation.",
+    "color": "#0369A1",
+    "sourceImage": "scale8-scheduling.png"
+  }
+]

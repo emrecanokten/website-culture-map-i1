@@ -1,0 +1,365 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@font-face {
+  font-family: "Source Serif 4";
+  font-style: normal;
+  font-weight: 600 700;
+  font-display: swap;
+  src: url("../fonts/source-serif-4-latin-ext.woff2") format("woff2");
+  unicode-range: U+0100-02BA, U+02BD-02C5, U+02C7-02CC, U+02CE-02D7, U+02DD-02FF, U+0304, U+0308, U+0329, U+1D00-1DBF, U+1E00-1E9F, U+1EF2-1EFF, U+2020, U+20A0-20AB, U+20AD-20C4, U+2113, U+2C60-2C7F, U+A720-A7FF;
+}
+@font-face {
+  font-family: "Source Serif 4";
+  font-style: normal;
+  font-weight: 600 700;
+  font-display: swap;
+  src: url("../fonts/source-serif-4-latin.woff2") format("woff2");
+  unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;
+}
+@font-face {
+  font-family: "Source Sans 3";
+  font-style: normal;
+  font-weight: 400 700;
+  font-display: swap;
+  src: url("../fonts/source-sans-3-latin-ext.woff2") format("woff2");
+  unicode-range: U+0100-02BA, U+02BD-02C5, U+02C7-02CC, U+02CE-02D7, U+02DD-02FF, U+0304, U+0308, U+0329, U+1D00-1DBF, U+1E00-1E9F, U+1EF2-1EFF, U+2020, U+20A0-20AB, U+20AD-20C4, U+2113, U+2C60-2C7F, U+A720-A7FF;
+}
+@font-face {
+  font-family: "Source Sans 3";
+  font-style: normal;
+  font-weight: 400 700;
+  font-display: swap;
+  src: url("../fonts/source-sans-3-latin.woff2") format("woff2");
+  unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;
+}
+
+@layer base {
+  :root {
+    --paper: #f7f7f5;
+    --ink: #161616;
+    --ink-soft: #3a342c;
+    --pen: #8f1d1d;
+    --rule: #161616;
+    --accent-color: #8f1d1d;
+    --accent-color-light: #a33a3a;
+    --accent-color-dark: #6e1616;
+  }
+
+  html {
+    scroll-behavior: smooth;
+    color-scheme: light;
+    scrollbar-color: var(--ink) var(--paper);
+  }
+
+  body {
+    background: var(--paper);
+    color: var(--ink);
+    font-family: "Source Sans 3", "Source Sans Pro", sans-serif;
+    font-weight: 400;
+  }
+
+  ::selection {
+    background: var(--pen);
+    color: var(--paper);
+  }
+
+  :focus-visible {
+    outline: 2px solid var(--pen);
+    outline-offset: 3px;
+  }
+}
+
+.sheet-open {
+  min-height: 100svh;
+  box-sizing: border-box;
+  display: flex;
+  flex-direction: column;
+  padding: 1.75rem 1.5rem 1.25rem;
+}
+
+.sheet-open h1 {
+  font-family: "Source Serif 4", Georgia, serif;
+  font-weight: 700;
+  font-size: clamp(3rem, 6.4vw, 5.25rem);
+  line-height: 0.92;
+  letter-spacing: -0.03em;
+  text-wrap: balance;
+  margin: 0 0 1rem;
+  max-width: 12ch;
+}
+
+.sheet-open h1 em {
+  font-style: normal;
+  background-image: linear-gradient(var(--pen), var(--pen));
+  background-repeat: no-repeat;
+  background-position: 0 92%;
+  background-size: 100% 0.06em;
+  animation: pen-line 700ms cubic-bezier(0.16, 1, 0.3, 1) both;
+}
+
+.sheet-now {
+  font-size: 1.5rem;
+  line-height: 1.4;
+  max-width: 68ch;
+  margin: 0 0 1.25rem;
+}
+
+.sheet-now a {
+  color: var(--ink);
+  font-weight: 700;
+  text-decoration-thickness: 1px;
+  text-underline-offset: 0.18em;
+}
+
+.sheet-now a:hover,
+.sheet-now a:focus-visible {
+  color: var(--pen);
+}
+
+.sheet-paths {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  border-top: 2px solid var(--rule);
+}
+
+.sheet-paths li {
+  border-bottom: 1px solid var(--rule);
+}
+
+.sheet-paths a {
+  display: grid;
+  grid-template-columns: 3.25rem 1fr;
+  gap: 0.75rem;
+  align-items: baseline;
+  padding: 0.55rem 0;
+  color: var(--ink);
+  text-decoration: none;
+  font-size: 1.25rem;
+  font-weight: 600;
+  letter-spacing: -0.02em;
+}
+
+.sheet-paths a span {
+  font-family: "Source Serif 4", Georgia, serif;
+  font-weight: 600;
+}
+
+.sheet-paths a:hover,
+.sheet-paths a:focus-visible {
+  color: var(--pen);
+}
+
+.sheet-place {
+  margin-top: auto;
+  padding-top: 2rem;
+  font-size: 0.95rem;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  color: var(--ink-soft);
+}
+
+.sheet-notes {
+  padding: 4.5rem 1.5rem 3rem;
+  border-top: 2px solid var(--rule);
+  max-width: 76rem;
+}
+
+.sheet-notes h2 {
+  font-family: "Source Sans 3", "Source Sans Pro", sans-serif;
+  font-weight: 600;
+  font-size: 1.35rem;
+  line-height: 1.35;
+  letter-spacing: -0.02em;
+  text-wrap: balance;
+  max-width: 36ch;
+  margin: 0 0 1.25rem;
+}
+
+.sheet-notes dl {
+  margin: 0;
+  max-width: 68ch;
+}
+
+.sheet-notes div + div {
+  margin-top: 1.25rem;
+}
+
+.sheet-notes dt {
+  font-weight: 700;
+  font-size: 1.05rem;
+}
+
+.sheet-notes dd {
+  margin: 0.2rem 0 0;
+  color: var(--ink-soft);
+  font-size: 1.125rem;
+  line-height: 1.45;
+}
+
+.sheet-bar {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.75rem 1.5rem;
+  align-items: baseline;
+  justify-content: space-between;
+  padding: 1rem 1.5rem;
+  border-bottom: 2px solid var(--rule);
+}
+
+.sheet-bar-name {
+  font-family: "Source Serif 4", Georgia, serif;
+  font-weight: 700;
+  font-size: 1.35rem;
+  color: var(--ink);
+  text-decoration: none;
+  letter-spacing: -0.03em;
+}
+
+.sheet-bar-paths {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.35rem 1rem;
+}
+
+.sheet-bar-paths a {
+  color: var(--ink);
+  text-decoration: none;
+  font-weight: 600;
+  font-size: 0.95rem;
+}
+
+.sheet-bar-paths a span {
+  font-family: "Source Serif 4", Georgia, serif;
+  margin-right: 0.35rem;
+}
+
+.sheet-bar-paths a.is-current,
+.sheet-bar-paths a:hover,
+.sheet-bar-paths a:focus-visible {
+  color: var(--pen);
+}
+
+.sheet-close {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.75rem 1.5rem;
+  justify-content: space-between;
+  align-items: baseline;
+  padding: 1.25rem 1.5rem 1.5rem;
+  border-top: 2px solid var(--rule);
+  color: var(--ink-soft);
+  font-size: 0.95rem;
+}
+
+.sheet-close nav {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.35rem 1rem;
+}
+
+.sheet-close a {
+  color: var(--ink);
+  font-weight: 600;
+  text-decoration: none;
+}
+
+.sheet-close a:hover,
+.sheet-close a:focus-visible {
+  color: var(--pen);
+}
+
+.sheet-close p {
+  margin: 0;
+}
+
+@media (min-width: 768px) {
+  .sheet-open,
+  .sheet-notes,
+  .sheet-bar,
+  .sheet-close {
+    padding-left: 4.5rem;
+    padding-right: 4.5rem;
+  }
+
+  .sheet-open {
+    padding-top: 2.75rem;
+  }
+}
+
+@keyframes pen-line {
+  from { background-size: 0 0.06em; }
+  to { background-size: 100% 0.06em; }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .sheet-open h1 em {
+    animation: none;
+    background-size: 100% 0.06em;
+  }
+}
+
+@layer components {
+  .line-clamp-2 {
+    display: -webkit-box;
+    -webkit-line-clamp: 2;
+    -webkit-box-orient: vertical;
+    overflow: hidden;
+  }
+  
+  .line-clamp-3 {
+    display: -webkit-box;
+    -webkit-line-clamp: 3;
+    -webkit-box-orient: vertical;
+    overflow: hidden;
+  }
+
+  /* Article typography enhancements */
+  .prose h2 {
+    @apply text-2xl font-bold text-gray-900 mt-8 mb-4 border-b border-gray-200 pb-2;
+  }
+  
+  .prose h3 {
+    @apply text-xl font-semibold text-gray-800 mt-6 mb-3;
+  }
+  
+  .prose h4 {
+    @apply text-lg font-medium text-gray-800 mt-4 mb-2;
+  }
+  
+  .prose p {
+    @apply text-gray-700 leading-relaxed mb-4;
+  }
+  
+  .prose ul, .prose ol {
+    @apply mb-4 pl-6;
+  }
+  
+  .prose li {
+    @apply text-gray-700 mb-1;
+  }
+  
+  .prose blockquote {
+    @apply border-l-4 border-blue-500 bg-blue-50 pl-4 py-2 italic text-gray-700 my-6;
+  }
+  
+  .prose a {
+    @apply text-blue-600 no-underline hover:underline hover:text-accent;
+  }
+  
+  .prose strong {
+    @apply font-semibold text-gray-900;
+  }
+}
+
+@layer utilities {
+  .text-balance {
+    text-wrap: balance;
+  }
+
+  .text-accent {
+    color: var(--accent-color);
+  }
+}
