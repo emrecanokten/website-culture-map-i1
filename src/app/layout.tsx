@@ -1,6 +1,5 @@
 import type { Metadata } from 'next'
 import './globals.css'
-import Navigation from '@/components/layout/Navigation'
 import Footer from '@/components/layout/Footer'
 
 export const metadata: Metadata = {
@@ -53,7 +52,6 @@ export default function RootLayout({
     <html lang="en">
       <body>
         <div className="min-h-screen flex flex-col">
-          <Navigation />
           <main className="flex-grow">{children}</main>
           <Footer />
         </div>
