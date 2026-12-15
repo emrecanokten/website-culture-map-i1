@@ -3,8 +3,8 @@ export function generateCultureMapStructuredData(): object {
     "@context": "https://schema.org",
     "@type": "WebApplication",
     name: "The Culture Map, Visualised",
-    url: "https://emrecanokten.com/culture-map",
-    image: "https://emrecanokten.com/og-culture-map.png",
+    url: "https://the-culture-map.vercel.app",
+    image: "https://the-culture-map.vercel.app/og-culture-map.png",
     description:
       "Interactive visualisations of Erin Meyer’s eight Culture Map scales: explore country positions, compare your team, and record where you sit.",
     applicationCategory: "EducationalApplication",
