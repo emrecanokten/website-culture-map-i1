@@ -10,7 +10,7 @@ export const metadata: Metadata = {
   authors: [{ name: 'Emre Can Okten' }],
   creator: 'Emre Can Okten',
   alternates: {
-    canonical: 'https://the-culture-map.vercel.app',
+    canonical: 'https://theculturemap.vercel.app',
   },
   icons: {
     icon: [
@@ -25,10 +25,10 @@ export const metadata: Metadata = {
     description:
       'Interactive visualisations of Erin Meyer’s eight Culture Map scales: explore country positions, compare your team, and see where cultures differ at work.',
     type: 'website',
-    url: 'https://the-culture-map.vercel.app',
+    url: 'https://theculturemap.vercel.app',
     images: [
       {
-        url: 'https://the-culture-map.vercel.app/og-culture-map.png',
+        url: 'https://theculturemap.vercel.app/og-culture-map.png',
         width: 1200,
         height: 630,
         alt: 'The Culture Map, Visualised - Emre Can Ökten',
@@ -40,7 +40,7 @@ export const metadata: Metadata = {
     title: 'The Culture Map, Visualised | Emre Can Ökten',
     description:
       'Interactive visualisations of Erin Meyer’s eight Culture Map scales: explore country positions, compare your team, and see where cultures differ at work.',
-    images: ['https://the-culture-map.vercel.app/og-culture-map.png'],
+    images: ['https://theculturemap.vercel.app/og-culture-map.png'],
   },
 }
 
