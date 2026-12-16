@@ -89,14 +89,14 @@ export default function QuadrantChart({
         role="img"
         aria-label={quadrant.title}
       >
-        <rect width={width} height={height} fill="#f9fafb" rx={8} />
+        <rect width={width} height={height} fill="#fff1e5" />
         <Group left={margin.left} top={margin.top}>
           <line
             x1={0}
             x2={innerWidth}
             y1={midY}
             y2={midY}
-            stroke="#d1d5db"
+            stroke="#1a1a1a"
             strokeWidth={1}
           />
           <line
@@ -104,7 +104,7 @@ export default function QuadrantChart({
             x2={midX}
             y1={0}
             y2={innerHeight}
-            stroke="#d1d5db"
+            stroke="#1a1a1a"
             strokeWidth={1}
           />
           <text
@@ -112,7 +112,7 @@ export default function QuadrantChart({
             y={-14}
             textAnchor="middle"
             fontSize={11}
-            fill="#4b5563"
+            fill="#3f382f"
           >
             {quadrant.y.highLabel}
           </text>
@@ -121,7 +121,7 @@ export default function QuadrantChart({
             y={innerHeight + 18}
             textAnchor="middle"
             fontSize={11}
-            fill="#4b5563"
+            fill="#3f382f"
           >
             {quadrant.y.lowLabel}
           </text>
@@ -130,7 +130,7 @@ export default function QuadrantChart({
             y={innerHeight + 38}
             textAnchor="start"
             fontSize={11}
-            fill="#4b5563"
+            fill="#3f382f"
           >
             {quadrant.x.lowLabel}
           </text>
@@ -139,7 +139,7 @@ export default function QuadrantChart({
             y={innerHeight + 38}
             textAnchor="end"
             fontSize={11}
-            fill="#4b5563"
+            fill="#3f382f"
           >
             {quadrant.x.highLabel}
           </text>
@@ -164,7 +164,7 @@ export default function QuadrantChart({
                   cx={cx}
                   cy={cy}
                   r={isHovered ? radius + 2 : radius}
-                  fill={isHovered ? '#111827' : '#4b5563'}
+                  fill={isHovered ? '#1a1a1a' : '#3f382f'}
                   stroke="white"
                   strokeWidth={1}
                 />
@@ -174,7 +174,7 @@ export default function QuadrantChart({
                     y={cy + 3}
                     fontSize={isHovered ? 11 : 10}
                     fontWeight={isHovered ? 600 : 400}
-                    fill={isHovered ? '#111827' : '#374151'}
+                    fill={isHovered ? '#1a1a1a' : '#3f382f'}
                   >
                     {point.name}
                   </text>
@@ -188,7 +188,7 @@ export default function QuadrantChart({
                 cx={xScale(hoveredPoint.plotX) ?? 0}
                 cy={yScale(hoveredPoint.plotY) ?? 0}
                 r={radius + 2}
-                fill="#111827"
+                fill="#1a1a1a"
                 stroke="white"
                 strokeWidth={1}
               />
@@ -197,7 +197,7 @@ export default function QuadrantChart({
                 y={(yScale(hoveredPoint.plotY) ?? 0) + 3}
                 fontSize={11}
                 fontWeight={600}
-                fill="#111827"
+                fill="#1a1a1a"
               >
                 {hoveredPoint.name}
               </text>
@@ -208,17 +208,17 @@ export default function QuadrantChart({
       <ChartTooltip open={tooltipOpen} left={tooltipLeft} top={tooltipTop}>
         {tooltipData ? (
           <div>
-            <div className="font-medium text-gray-900">
+            <div className="font-medium text-ink">
               {tooltipData.fullName}
             </div>
-            <div className="text-gray-600">
+            <div className="text-ink-soft">
               {poleRelativeLabel(
                 tooltipData.yScore,
                 yPoles.left,
                 yPoles.right
               )}
             </div>
-            <div className="text-gray-600">
+            <div className="text-ink-soft">
               {poleRelativeLabel(
                 tooltipData.xScore,
                 xPoles.left,

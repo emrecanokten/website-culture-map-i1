@@ -12,22 +12,21 @@ export default function GuideCards({ cards }: GuideCardsProps) {
       {cards.map((card) => (
         <article
           key={card.scaleId}
-          className="rounded-lg border border-gray-100 bg-white p-5 shadow-sm"
-          style={{ borderLeftWidth: 4, borderLeftColor: card.color }}
+          className="border border-ink bg-paper p-5"
         >
-          <h3 className="text-lg font-semibold text-gray-900">{card.label}</h3>
-          <p className="text-sm text-gray-500 mb-3">
+          <h3 className="text-lg font-semibold text-ink">{card.label}</h3>
+          <p className="text-sm text-ink-soft mb-3">
             {card.leftPole} ← → {card.rightPole}
           </p>
           <p
             className={`text-sm leading-relaxed ${
-              card.skipped ? 'text-gray-500' : 'text-gray-700'
+              card.skipped ? 'text-ink-soft' : 'text-ink'
             }`}
           >
             {card.body}
           </p>
           {card.omittedNote && (
-            <p className="text-xs text-gray-400 mt-3">{card.omittedNote}</p>
+            <p className="text-xs text-ink-soft mt-3">{card.omittedNote}</p>
           )}
         </article>
       ))}

@@ -32,10 +32,7 @@ export default function ScaleScatter({
   onHover,
 }: ScaleScatterProps) {
   const points = useMemo(() => getScalePoints(scale.id), [scale.id])
-  const colorForScore = useMemo(
-    () => createScoreColorScale(scale.color),
-    [scale.color]
-  )
+  const colorForScore = useMemo(() => createScoreColorScale('#1a1a1a'), [])
   const innerWidth = Math.max(0, width - margin.left - margin.right)
   const innerHeight = Math.max(0, height - margin.top - margin.bottom)
   const baselineY = innerHeight * 0.55
@@ -86,21 +83,21 @@ export default function ScaleScatter({
         role="img"
         aria-label={`${scale.label} scatter chart`}
       >
-        <rect width={width} height={height} fill="#f9fafb" rx={8} />
+        <rect width={width} height={height} fill="#fff1e5" />
         <Group left={margin.left} top={margin.top}>
           <line
             x1={0}
             x2={innerWidth}
             y1={baselineY}
             y2={baselineY}
-            stroke="#d1d5db"
+            stroke="#1a1a1a"
             strokeWidth={1}
           />
           <text
             x={0}
             y={baselineY - 36}
             fontSize={11}
-            fill="#4b5563"
+            fill="#3f382f"
             textAnchor="start"
           >
             {scale.leftPole}
@@ -109,7 +106,7 @@ export default function ScaleScatter({
             x={innerWidth}
             y={baselineY - 36}
             fontSize={11}
-            fill="#4b5563"
+            fill="#3f382f"
             textAnchor="end"
           >
             {scale.rightPole}
@@ -129,7 +126,7 @@ export default function ScaleScatter({
                   cy={layout.y}
                   r={isHovered ? radius + 2 : radius}
                   fill={colorForScore(point.score)}
-                  stroke={isHovered ? '#111827' : 'white'}
+                  stroke={isHovered ? '#1a1a1a' : '#fff1e5'}
                   strokeWidth={isHovered ? 1.5 : 1}
                 />
               </g>

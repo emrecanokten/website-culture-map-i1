@@ -101,7 +101,7 @@ function ProfilePlot({
         role="img"
         aria-label="Country profile across eight Culture Map scales"
       >
-        <rect width={width} height={height} fill="#f9fafb" rx={8} />
+        <rect width={width} height={height} fill="#fff1e5" />
         <Group left={margin.left} top={margin.top}>
           {rows.map((row) => {
             const y = rowY(row.scaleIndex)
@@ -112,7 +112,7 @@ function ProfilePlot({
                   x2={innerWidth}
                   y1={y}
                   y2={y}
-                  stroke="#e5e7eb"
+                  stroke="#c4b5a4"
                   strokeWidth={1}
                 />
                 <text
@@ -217,11 +217,11 @@ function ProfilePlot({
       <ChartTooltip open={tooltipOpen} left={tooltipLeft} top={tooltipTop}>
         {tooltipData && tooltipData.point.score !== null ? (
           <div>
-            <div className="font-medium text-gray-900">
+            <div className="font-medium text-ink">
               {tooltipData.series.fullName}
             </div>
-            <div className="text-gray-600">{tooltipData.point.label}</div>
-            <div className="text-gray-600">
+            <div className="text-ink-soft">{tooltipData.point.label}</div>
+            <div className="text-ink-soft">
               {poleRelativeLabel(
                 tooltipData.point.score,
                 tooltipData.point.leftPole,
@@ -264,10 +264,10 @@ export default function CountryProfileChart({
   return (
     <div className="space-y-4">
       <div>
-        <h3 className="text-lg font-semibold text-gray-900 mb-1">
+        <h3 className="text-lg font-semibold text-ink mb-1">
           Country profile
         </h3>
-        <p className="text-sm text-gray-500">
+        <p className="text-sm text-ink-soft">
           Each line is one nationality across the eight scales. Your country
           uses a thicker stroke. Click a teammate in the legend to hide their
           line. Dots are omitted where a country has no published score.
@@ -298,10 +298,10 @@ export default function CountryProfileChart({
               }}
               onMouseEnter={() => setHoveredCountryId(item.countryId)}
               onMouseLeave={() => setHoveredCountryId(null)}
-              className={`inline-flex items-center rounded-full border px-3 py-1.5 text-sm transition-colors focus:outline-none focus-visible:ring-2 focus-visible:ring-offset-2 disabled:cursor-default ${
+              className={`inline-flex items-center border px-3 py-1.5 text-sm transition-colors disabled:cursor-default ${
                 hidden
-                  ? 'border-gray-200 text-gray-400 bg-white'
-                  : 'border-gray-900 text-gray-900 bg-white shadow-sm'
+                  ? 'border-ink text-ink-soft bg-paper'
+                  : 'border-ink text-ink bg-paper'
               }`}
             >
               <span
@@ -316,14 +316,14 @@ export default function CountryProfileChart({
               />
               {item.name}
               {item.isUser && (
-                <span className="ml-1.5 text-xs text-gray-400">you</span>
+                <span className="ml-1.5 text-xs text-ink-soft">you</span>
               )}
             </button>
           )
         })}
       </div>
       {hiddenCount > 0 && (
-        <p className="text-xs text-gray-400">
+        <p className="text-xs text-ink-soft">
           {hiddenCount} {hiddenCount === 1 ? 'line' : 'lines'} hidden. Click a
           faded name to show it.
         </p>
@@ -348,7 +348,7 @@ export default function CountryProfileChart({
           })
           .join('. ')}
       </p>
-      <ResponsiveChart minHeight={560} className="rounded-lg overflow-hidden">
+      <ResponsiveChart minHeight={560} className="overflow-hidden">
         {({ width, height }) => (
           <ProfilePlot
             width={width}

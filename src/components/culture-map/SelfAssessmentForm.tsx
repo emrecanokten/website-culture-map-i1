@@ -90,7 +90,7 @@ export default function SelfAssessmentForm() {
   if (!hasMounted) {
     return (
       <div
-        className="rounded-lg border border-gray-100 bg-gray-50 min-h-[120px]"
+        className="border border-ink bg-paper min-h-[120px]"
         aria-hidden="true"
       />
     )
@@ -100,10 +100,10 @@ export default function SelfAssessmentForm() {
     return (
       <div
         role="status"
-        className="rounded-lg border border-gray-100 bg-gray-50 px-5 py-6"
+        className="border border-ink bg-paper px-5 py-6"
       >
-        <p className="text-gray-900 font-medium">Thank you.</p>
-        <p className="text-sm text-gray-600 mt-2">
+        <p className="text-ink font-medium">Thank you.</p>
+        <p className="text-sm text-ink-soft mt-2">
           Your self-assessment is saved anonymously. This tab will not submit
           another response.
         </p>
@@ -115,7 +115,7 @@ export default function SelfAssessmentForm() {
 
   return (
     <form onSubmit={handleSubmit} className="space-y-8">
-      <p className="text-sm text-gray-500">
+      <p className="text-sm text-ink-soft">
         This is where you think you sit, not the book&apos;s national score.
         Answers are stored anonymously.
       </p>
@@ -123,7 +123,7 @@ export default function SelfAssessmentForm() {
       <div>
         <label
           htmlFor="self-assessment-nationality"
-          className="block text-sm font-semibold text-gray-900 mb-2"
+          className="block text-sm font-semibold text-ink mb-2"
         >
           Your nationality
         </label>
@@ -135,7 +135,7 @@ export default function SelfAssessmentForm() {
             setNationality(isCountryId(value) ? value : '')
           }}
           required
-          className="w-full max-w-md rounded-lg border border-gray-200 bg-white px-3 py-2.5 text-sm text-gray-900 focus:outline-none focus-visible:ring-2 focus-visible:ring-offset-2"
+          className="w-full max-w-md border border-ink bg-paper px-3 py-2.5 text-sm text-ink"
         >
           <option value="">Select your nationality</option>
           {countries.map((country) => (
@@ -155,11 +155,11 @@ export default function SelfAssessmentForm() {
               <div className="flex items-baseline justify-between gap-3 mb-2">
                 <label
                   htmlFor={inputId}
-                  className="text-sm font-semibold text-gray-900"
+                  className="text-sm font-semibold text-ink"
                 >
                   {scale.label}
                 </label>
-                <span className="text-sm tabular-nums text-gray-500">
+                <span className="text-sm tabular-nums text-ink-soft">
                   {value}
                 </span>
               </div>
@@ -178,9 +178,9 @@ export default function SelfAssessmentForm() {
                 aria-valuenow={value}
                 aria-valuetext={`${value} of 10, between ${scale.leftPole} and ${scale.rightPole}`}
                 className="w-full h-2 cursor-pointer"
-                style={{ accentColor: scale.color }}
+                style={{ accentColor: '#1a1a1a' }}
               />
-              <div className="flex justify-between gap-4 mt-1.5 text-xs text-gray-500">
+              <div className="flex justify-between gap-4 mt-1.5 text-xs text-ink-soft">
                 <span>{scale.leftPole}</span>
                 <span className="text-right">{scale.rightPole}</span>
               </div>
@@ -199,12 +199,12 @@ export default function SelfAssessmentForm() {
         <button
           type="submit"
           disabled={!canSubmit}
-          className="inline-flex items-center px-6 py-3 bg-gray-900 text-white font-medium rounded-lg hover:bg-gray-800 hover:text-accent transition-colors disabled:opacity-40 disabled:cursor-not-allowed disabled:pointer-events-none"
+          className="inline-flex items-center px-6 py-3 bg-ink text-paper font-medium hover:bg-ink-soft hover:text-accent transition-colors disabled:opacity-40 disabled:cursor-not-allowed disabled:pointer-events-none"
         >
           {isSaving ? 'Saving…' : 'Submit'}
         </button>
         {!isCountryId(nationality) && (
-          <p className="text-sm text-gray-500 mt-3">
+          <p className="text-sm text-ink-soft mt-3">
             Choose your nationality to submit.
           </p>
         )}

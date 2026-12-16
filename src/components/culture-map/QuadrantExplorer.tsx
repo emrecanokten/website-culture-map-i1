@@ -42,13 +42,13 @@ export default function QuadrantExplorer() {
         }}
       />
       <div>
-        <h3 className="text-lg font-semibold text-gray-900 mb-1">
+        <h3 className="text-lg font-semibold text-ink mb-1">
           {quadrant.title}
         </h3>
-        <p className="text-sm text-gray-500">
+        <p className="text-sm text-ink-soft">
           {quadrant.y.highLabel} × {quadrant.x.lowLabel} through to{' '}
           {quadrant.y.lowLabel} × {quadrant.x.highLabel}
-          <span className="text-gray-400">
+          <span className="text-ink-soft">
             {' '}
             · {countryCount} {countryCount === 1 ? 'country' : 'countries'}
           </span>
@@ -56,7 +56,7 @@ export default function QuadrantExplorer() {
       </div>
       <ResponsiveChart
         minHeight={320}
-        className="h-80 sm:h-96 md:h-[480px] rounded-lg overflow-hidden"
+        className="h-80 sm:h-96 md:h-[480px] overflow-hidden"
       >
         {({ width, height }) => (
           <QuadrantChart
@@ -68,7 +68,7 @@ export default function QuadrantExplorer() {
           />
         )}
       </ResponsiveChart>
-      <p className="text-xs text-gray-400">
+      <p className="text-xs text-ink-soft">
         Positions combine the two scales. A country appears only if it has a
         score on both axes. Hover a country for both pole-relative readings.
         Axis labels name the poles; colour is not used to encode position.

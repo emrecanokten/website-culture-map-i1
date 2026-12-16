@@ -26,10 +26,10 @@ export default function QuadrantSelector({
             role="tab"
             aria-selected={selected}
             onClick={() => onChange(quadrant.id)}
-            className={`inline-flex items-center rounded-full border px-3 py-1.5 text-sm transition-colors focus:outline-none focus-visible:ring-2 focus-visible:ring-offset-2 ${
+            className={`inline-flex items-center border px-3 py-1.5 text-sm transition-colors ${
               selected
-                ? 'border-gray-900 text-gray-900 bg-white shadow-sm'
-                : 'border-gray-200 text-gray-600 bg-white hover:border-gray-400'
+                ? 'border-ink text-ink bg-paper'
+                : 'border-ink text-ink-soft bg-paper hover:border-ink'
             }`}
           >
             {quadrant.title}

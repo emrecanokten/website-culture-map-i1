@@ -1,6 +1,6 @@
 import type { ScaleId } from './types'
 
-export const MISSING_COUNTRY_FILL = '#D1D5DB'
+export const MISSING_COUNTRY_FILL = '#d7c4ae'
 
 export const SCALE_COLORS: Record<ScaleId, string> = {
   communicating: '#0F766E',

@@ -8,7 +8,7 @@ type ScaleCaptionProps = {
 
 export default function ScaleCaption({ scale }: ScaleCaptionProps) {
   return (
-    <div className="grid grid-cols-1 md:grid-cols-2 gap-6 pt-6 border-t border-dashed border-gray-200">
+    <div className="grid grid-cols-1 md:grid-cols-2 gap-6 pt-6 border-t border-ink">
       <div>
         <h3
           className="text-sm font-semibold mb-2"
@@ -16,7 +16,7 @@ export default function ScaleCaption({ scale }: ScaleCaptionProps) {
         >
           {scale.leftPole}
         </h3>
-        <p className="text-sm text-gray-600 leading-relaxed">
+        <p className="text-sm text-ink-soft leading-relaxed">
           {scale.leftDefinition}
         </p>
       </div>
@@ -27,7 +27,7 @@ export default function ScaleCaption({ scale }: ScaleCaptionProps) {
         >
           {scale.rightPole}
         </h3>
-        <p className="text-sm text-gray-600 leading-relaxed">
+        <p className="text-sm text-ink-soft leading-relaxed">
           {scale.rightDefinition}
         </p>
       </div>

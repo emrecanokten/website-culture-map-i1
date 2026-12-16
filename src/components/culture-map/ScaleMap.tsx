@@ -37,10 +37,7 @@ export default function ScaleMap({
   hoveredCountryId,
   onHover,
 }: ScaleMapProps) {
-  const colorForScore = useMemo(
-    () => createScoreColorScale(scale.color),
-    [scale.color]
-  )
+  const colorForScore = useMemo(() => createScoreColorScale('#1a1a1a'), [])
   const {
     tooltipOpen,
     tooltipLeft,
@@ -69,7 +66,7 @@ export default function ScaleMap({
         role="img"
         aria-label={`${scale.label} world map`}
       >
-        <rect width={width} height={height} fill="#f9fafb" rx={8} />
+        <rect width={width} height={height} fill="#fff1e5" />
         <Mercator
           data={worldFeatures}
           scale={projectionScale}
@@ -112,7 +109,7 @@ export default function ScaleMap({
                   key={key}
                   d={path}
                   fill={fill}
-                  stroke={isHovered ? scale.color : '#ffffff'}
+                  stroke={isHovered ? '#1a1a1a' : '#fff1e5'}
                   strokeWidth={isHovered ? 1.5 : 0.4}
                   style={{ cursor: hasScore ? 'pointer' : 'default' }}
                     onMouseEnter={(event) => {
@@ -168,8 +165,8 @@ export default function ScaleMap({
       <ChartTooltip open={tooltipOpen} left={tooltipLeft} top={tooltipTop}>
         {tooltipData ? (
           <div>
-            <div className="font-medium text-gray-900">{tooltipData.title}</div>
-            <div className="text-gray-600">{tooltipData.detail}</div>
+            <div className="font-medium text-ink">{tooltipData.title}</div>
+            <div className="text-ink-soft">{tooltipData.detail}</div>
           </div>
         ) : null}
       </ChartTooltip>

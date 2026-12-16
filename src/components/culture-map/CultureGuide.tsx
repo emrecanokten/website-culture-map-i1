@@ -191,7 +191,7 @@ export default function CultureGuide() {
         <div>
           <label
             htmlFor="culture-guide-nationality"
-            className="block text-sm font-semibold text-gray-900 mb-2"
+            className="block text-sm font-semibold text-ink mb-2"
           >
             Your nationality
           </label>
@@ -202,7 +202,7 @@ export default function CultureGuide() {
               const value = event.target.value
               setUserCountryId(isCountryId(value) ? value : null)
             }}
-            className="w-full max-w-md rounded-lg border border-gray-200 bg-white px-3 py-2.5 text-sm text-gray-900 focus:outline-none focus-visible:ring-2 focus-visible:ring-offset-2"
+            className="w-full max-w-md border border-ink bg-paper px-3 py-2.5 text-sm text-ink"
           >
             <option value="">Select your nationality</option>
             {allCountries.map((country) => (
@@ -216,11 +216,11 @@ export default function CultureGuide() {
         <div>
           <label
             id="culture-guide-teammates-label"
-            className="block text-sm font-semibold text-gray-900 mb-2"
+            className="block text-sm font-semibold text-ink mb-2"
           >
             Nationalities on your team
           </label>
-          <p className="text-sm text-gray-500 mb-3">
+          <p className="text-sm text-ink-soft mb-3">
             Choose at least one other country. Your own nationality is omitted
             from this list.
           </p>
@@ -231,12 +231,12 @@ export default function CultureGuide() {
               aria-expanded={teammateMenuOpen}
               aria-labelledby="culture-guide-teammates-label"
               onClick={() => setTeammateMenuOpen((open) => !open)}
-              className="flex w-full items-center justify-between gap-2 rounded-lg border border-gray-200 bg-white px-3 py-2.5 text-left text-sm text-gray-900 focus:outline-none focus-visible:ring-2 focus-visible:ring-offset-2"
+              className="flex w-full items-center justify-between gap-2 border border-ink bg-paper px-3 py-2.5 text-left text-sm text-ink"
             >
               <span
                 className={
                   selection.teammateIds.length === 0
-                    ? 'text-gray-500'
+                    ? 'text-ink-soft'
                     : 'truncate'
                 }
               >
@@ -245,18 +245,18 @@ export default function CultureGuide() {
                   : formatCountryList(selection.teammateIds)}
               </span>
               <ChevronDown
-                className={`h-4 w-4 shrink-0 text-gray-500 transition-transform ${
+                className={`h-4 w-4 shrink-0 text-ink-soft transition-transform ${
                   teammateMenuOpen ? 'rotate-180' : ''
                 }`}
                 aria-hidden="true"
               />
             </button>
             {teammateMenuOpen && (
-              <div className="absolute z-20 mt-1 w-full overflow-hidden rounded-lg border border-gray-200 bg-white shadow-lg">
-                <div className="border-b border-gray-100 p-2">
+              <div className="absolute z-20 mt-1 w-full overflow-hidden border border-ink bg-paper">
+                <div className="border-b border-ink p-2">
                   <label className="relative block">
                     <Search
-                      className="pointer-events-none absolute left-2.5 top-1/2 h-4 w-4 -translate-y-1/2 text-gray-400"
+                      className="pointer-events-none absolute left-2.5 top-1/2 h-4 w-4 -translate-y-1/2 text-ink-soft"
                       aria-hidden="true"
                     />
                     <input
@@ -269,7 +269,7 @@ export default function CultureGuide() {
                       }}
                       placeholder="Search countries"
                       aria-label="Search team nationalities"
-                      className="w-full rounded-md border border-gray-200 bg-white py-1.5 pl-8 pr-2 text-sm text-gray-900 placeholder:text-gray-400 focus:outline-none focus-visible:ring-2 focus-visible:ring-offset-0"
+                      className="w-full border border-ink bg-paper py-1.5 pl-8 pr-2 text-sm text-ink placeholder:text-ink-soft"
                     />
                   </label>
                 </div>
@@ -280,7 +280,7 @@ export default function CultureGuide() {
                   className="max-h-52 overflow-auto py-1"
                 >
                   {filteredTeammateCountries.length === 0 ? (
-                    <li className="px-3 py-2 text-sm text-gray-500">
+                    <li className="px-3 py-2 text-sm text-ink-soft">
                       No matching countries
                     </li>
                   ) : (
@@ -292,12 +292,12 @@ export default function CultureGuide() {
                           role="option"
                           aria-selected={selected}
                         >
-                          <label className="flex cursor-pointer items-center gap-2 px-3 py-2 text-sm text-gray-900 hover:bg-gray-50">
+                          <label className="flex cursor-pointer items-center gap-2 px-3 py-2 text-sm text-ink hover:bg-ink/5">
                             <input
                               type="checkbox"
                               checked={selected}
                               onChange={() => toggleTeammate(country.id)}
-                              className="h-4 w-4 rounded border-gray-300 text-gray-900 focus:ring-offset-0"
+                              className="h-4 w-4 rounded border-ink text-ink focus:ring-offset-0"
                             />
                             {country.fullName}
                           </label>
@@ -313,7 +313,7 @@ export default function CultureGuide() {
             <button
               type="button"
               onClick={clearTeammates}
-              className="mt-2 text-sm text-gray-500 underline hover:text-accent"
+              className="mt-2 text-sm text-ink-soft underline hover:text-accent"
             >
               Clear
             </button>
@@ -323,7 +323,7 @@ export default function CultureGuide() {
         {coverageNotes.length > 0 && (
           <div
             role="status"
-            className="rounded-lg border border-amber-200 bg-amber-50 px-4 py-3 text-sm text-amber-950"
+            className="border border-ink bg-paper px-4 py-3 text-sm text-ink"
           >
             <p className="font-medium mb-2">
               Some selected countries are missing published scores. Those
@@ -343,18 +343,18 @@ export default function CultureGuide() {
           <button
             type="submit"
             disabled={!canGenerate}
-            className="inline-flex items-center px-6 py-3 bg-gray-900 text-white font-medium rounded-lg hover:bg-gray-800 hover:text-accent transition-colors disabled:opacity-40 disabled:cursor-not-allowed disabled:pointer-events-none"
+            className="inline-flex items-center px-6 py-3 bg-ink text-paper font-medium hover:bg-ink-soft hover:text-accent transition-colors disabled:opacity-40 disabled:cursor-not-allowed disabled:pointer-events-none"
           >
             Guide me through culture maps
           </button>
           {!canGenerate && (
-            <p className="text-sm text-gray-500 mt-3">
+            <p className="text-sm text-ink-soft mt-3">
               Choose your nationality and at least one other country to
               continue.
             </p>
           )}
           {canGenerate && submitted && !inputsMatchSubmitted && (
-            <p className="text-sm text-gray-500 mt-3">
+            <p className="text-sm text-ink-soft mt-3">
               Your selection has changed. Click the button again to update the
               guide.
             </p>
@@ -364,7 +364,7 @@ export default function CultureGuide() {
 
       {submitted?.userCountryId && submittedUserName && comparison && (
         <div className="space-y-6 pt-2">
-          <p className="text-gray-700">
+          <p className="text-ink">
             Comparing {submittedUserName} with{' '}
             {formatCountryList(submitted.teammateIds)}.
           </p>
@@ -374,10 +374,10 @@ export default function CultureGuide() {
             teammateIds={submitted.teammateIds}
           />
           <div>
-            <h3 className="text-lg font-semibold text-gray-900 mb-1">
+            <h3 className="text-lg font-semibold text-ink mb-1">
               Notes by scale
             </h3>
-            <p className="text-sm text-gray-500">
+            <p className="text-sm text-ink-soft">
               These notes compare published national positions, not
               individuals. Personality still varies widely within every
               country.

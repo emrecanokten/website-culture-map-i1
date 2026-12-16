@@ -37,14 +37,14 @@
 
 @layer base {
   :root {
-    --paper: #f7f7f5;
-    --ink: #161616;
-    --ink-soft: #3a342c;
-    --pen: #8f1d1d;
-    --rule: #161616;
-    --accent-color: #8f1d1d;
-    --accent-color-light: #a33a3a;
-    --accent-color-dark: #6e1616;
+    --paper: #fff1e5;
+    --ink: #1a1a1a;
+    --ink-soft: #3f382f;
+    --pen: #1a1a1a;
+    --rule: #1a1a1a;
+    --accent-color: #1a1a1a;
+    --accent-color-light: #3f382f;
+    --accent-color-dark: #1a1a1a;
   }
 
   html {
@@ -294,10 +294,21 @@
   to { background-size: 100% 0.06em; }
 }
 
+.gap-callout {
+  border-top: 1px solid var(--ink);
+  padding-top: 0.6rem;
+  animation: rule-draw 700ms cubic-bezier(0.16, 1, 0.3, 1) both;
+}
+
+@keyframes rule-draw {
+  from { clip-path: inset(0 100% 0 0); }
+  to { clip-path: inset(0 0 0 0); }
+}
+
 @media (prefers-reduced-motion: reduce) {
-  .sheet-open h1 em {
+  .sheet-open h1 em,
+  .gap-callout {
     animation: none;
-    background-size: 100% 0.06em;
   }
 }
 
