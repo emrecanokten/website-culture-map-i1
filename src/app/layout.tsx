@@ -11,14 +11,6 @@ export const metadata: Metadata = {
   alternates: {
     canonical: 'https://theculturemap.vercel.app',
   },
-  icons: {
-    icon: [
-      { url: '/images/icons/Logo EO - Favicon.svg', type: 'image/svg+xml' },
-      { url: '/images/icons/Logo EO - Favicon.png', type: 'image/png' },
-    ],
-    shortcut: '/images/icons/Logo EO - Favicon.png',
-    apple: '/images/icons/Logo EO - Favicon.png',
-  },
   openGraph: {
     title: 'The Culture Map, Visualised | Emre Can Ökten',
     description:
